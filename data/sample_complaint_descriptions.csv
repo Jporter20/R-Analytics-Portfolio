@@ -1,0 +1,18 @@
+category_value,description
+Credit Reporting,Customer disputed a credit bureau reporting delay after a payment posted.
+Credit Reporting,Account still showed past due on the credit report after the payoff cleared.
+Credit Reporting,Customer says the reported balance does not match the statement and wants a correction.
+Credit Reporting,Reporting error: late payment listed even though the payment was made on time.
+Credit Reporting,Customer requested removal of a duplicate account from the credit report.
+Credit Reporting,Dispute filed because the reported payment history looks wrong.
+Credit Reporting,Customer asked why the credit bureau shows an open balance after payoff.
+Credit Bureau Reporting,Credit bureau still shows a balance after the account was settled.
+Credit Bureau Reporting,Customer disputes bureau reporting of a late payment during a payment extension.
+Credit Bureau Reporting,Reported account status is incorrect on the credit report; customer wants it updated.
+Credit Bureau Reporting,Customer received a denial letter and blames incorrect bureau reporting.
+Credit Bureau Reporting,Payment was posted late and the bureau reporting was not corrected after dispute.
+Vendor/Dealer Experience,Merchant did not honor the agreed price at signing.
+Vendor/Dealer Experience,Long wait at the store and confusing paperwork at signing.
+Vendor/Dealer Experience,Merchant did not return calls about a defective item.
+No Merchandise,Customer paid and never received the product from the merchant.
+No Merchandise,Order was never delivered and the merchant is not responding.

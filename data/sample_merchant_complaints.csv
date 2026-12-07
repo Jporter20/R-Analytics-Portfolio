@@ -1,0 +1,22 @@
+complaint_id,received_date,category_value,merchant_id,merchant_name,loan_type,is_closed,days_to_resolve
+C0001,2019-09-20,Vendor/Dealer Experience,M001,Merchant A,installment,0,
+C0002,2019-10-28,Vendor/Dealer Experience,M001,Merchant A,installment,1,19
+C0003,2019-10-24,Vendor/Dealer Experience,M001,Merchant A,installment,1,27
+C0004,2019-11-16,No Merchandise,M001,Merchant A,installment,1,15
+C0005,2019-11-21,Vendor/Dealer Experience,M001,Merchant A,installment,0,
+C0006,2019-11-29,Vendor/Dealer Experience,M001,Merchant A,installment,1,18
+C0007,2019-10-12,No Merchandise,M001,Merchant A,installment,0,
+C0008,2019-10-07,Vendor/Dealer Experience,M002,Merchant B,installment,1,9
+C0009,2019-10-26,No Merchandise,M002,Merchant B,installment,1,13
+C0010,2019-11-28,Vendor/Dealer Experience,M002,Merchant B,installment,0,
+C0011,2019-11-12,Vendor/Dealer Experience,M003,Merchant C,partner_in_store,1,3
+C0012,2019-11-22,No Merchandise,M003,Merchant C,partner_in_store,1,8
+C0013,2019-09-19,Vendor/Dealer Experience,M003,Merchant C,partner_in_store,1,9
+C0014,2019-11-13,No Merchandise,M003,Merchant C,partner_in_store,1,6
+C0015,2019-10-10,Vendor/Dealer Experience,M003,Merchant C,partner_in_store,1,3
+C0016,2019-10-26,Vendor/Dealer Experience,M004,Merchant D,installment,0,
+C0017,2019-10-22,Vendor/Dealer Experience,M004,Merchant D,installment,0,
+C0018,2019-11-03,Vendor/Dealer Experience,M004,Merchant D,installment,1,23
+C0019,2019-09-17,Vendor/Dealer Experience,M004,Merchant D,installment,1,9
+C0020,2019-03-01,Vendor/Dealer Experience,M001,Merchant A,installment,1,10
+C0021,2019-11-10,Credit Reporting,M002,Merchant B,installment,1,5

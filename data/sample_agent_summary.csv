@@ -1,0 +1,31 @@
+summary_date,agent_id,dept,site,training_min,meeting_min
+2019-01-15,AG001,CS,site_a,35,20
+2019-01-15,AG002,CS,site_a,65,40
+2019-01-15,AG003,Collections,site_b,95,60
+2019-01-15,AG004,Merchant Care,site_b,125,80
+2019-01-15,AG005,Vendor,site_a,155,100
+2019-02-15,AG001,CS,site_a,40,20
+2019-02-15,AG002,CS,site_a,70,40
+2019-02-15,AG003,Collections,site_b,100,60
+2019-02-15,AG004,Merchant Care,site_b,130,80
+2019-02-15,AG005,Vendor,site_a,160,100
+2019-03-15,AG001,CS,site_a,45,20
+2019-03-15,AG002,CS,site_a,75,40
+2019-03-15,AG003,Collections,site_b,105,60
+2019-03-15,AG004,Merchant Care,site_b,135,80
+2019-03-15,AG005,Vendor,site_a,165,100
+2019-04-15,AG001,CS,site_a,50,20
+2019-04-15,AG002,CS,site_a,80,40
+2019-04-15,AG003,Collections,site_b,110,60
+2019-04-15,AG004,Merchant Care,site_b,140,80
+2019-04-15,AG005,Vendor,site_a,170,100
+2019-05-15,AG001,CS,site_a,55,20
+2019-05-15,AG002,CS,site_a,85,40
+2019-05-15,AG003,Collections,site_b,115,60
+2019-05-15,AG004,Merchant Care,site_b,145,80
+2019-05-15,AG005,Vendor,site_a,175,100
+2019-06-15,AG001,CS,site_a,60,20
+2019-06-15,AG002,CS,site_a,90,40
+2019-06-15,AG003,Collections,site_b,120,60
+2019-06-15,AG004,Merchant Care,site_b,150,80
+2019-06-15,AG005,Vendor,site_a,180,100
