@@ -16,7 +16,7 @@ Automate the search: read a file of loan numbers, retrieve charge-off date, last
 
 ## Dashboard / reporting supported
 
-[TBD: confirm whether this was compliance support only, or also QA work feeding a QA dashboard.]
+The script exports a review-ready Excel file of the requested account fields for the compliance team.
 
 ## Tools Used
 
@@ -24,7 +24,7 @@ R (`dplyr`, `openxlsx`), SQL, Excel
 
 ## Business Impact
 
-[TBD: e.g. time saved or how often it ran. Only add what you can stand behind.]
+The script produces a review-ready Excel file from a list of loan numbers, so the compliance team no longer had to look up each account one at a time.
 
 ## Skills Demonstrated
 

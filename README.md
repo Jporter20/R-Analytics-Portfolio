@@ -9,13 +9,13 @@ Collection of R (and supporting SQL) analytics projects from my work at a consum
 | Project | Business problem | Dashboard / reporting supported |
 |---------|------------------|----------------------------------|
 | [Collections Portfolio Monitoring](collections-portfolio-monitoring) | Leadership needed daily and month-to-date visibility into how the portfolio was distributed across delinquency buckets, and how charge-offs were assigned to recovery agencies | Collections dashboard |
-| [SMS Performance Analytics](sms-performance-analytics) | Leadership needed visibility into inbound text volume, response rates, and response times | [TBD: confirm dashboard / report] |
-| [Customer Hardship Analysis](customer-hardship-analysis) | Quantify how much of charge-off volume was associated with job-loss or unemployment notes | [TBD: confirm — one-time analysis or recurring report?] |
-| [Account Lookup Automation](account-lookup-automation) | Replace manual, account-by-account lookups for the compliance team with a repeatable file-in, file-out process | [TBD: confirm — QA / compliance support?] |
-| [Origination Date Enrichment](origination-date-enrichment) | Fill in missing account-open dates so age-based reporting was complete | [TBD: confirm which report needed it] |
-| [Agent Training Hours](agent-training-hours) | Compare training and meeting time across departments and call-center sites | [TBD: confirm — QA dashboard?] |
-| [Complaints Analytics](complaints-analytics) | Surface complaint themes and merchants with high complaint rates | [TBD: confirm — QA / complaints dashboard?] |
-| [Call Volume Forecasting](call-volume-forecasting) | Forecast call volume to support staffing plans | [TBD: confirm — staffing / call center dashboard?] |
+| [SMS Performance Analytics](sms-performance-analytics) | Leadership needed visibility into inbound text volume, response rates, and response times | Excel workbook of volume, response rates, and response times |
+| [Customer Hardship Analysis](customer-hardship-analysis) | During COVID, quantify how much of charge-off volume was associated with job-loss or unemployment notes, to help anticipate whether those customers would fail to repay | COVID-period analysis of charge-offs linked to job-loss notes |
+| [Account Lookup Automation](account-lookup-automation) | Replace manual, account-by-account lookups for the compliance team with a repeatable file-in, file-out process | Review-ready Excel file for the compliance team |
+| [Origination Date Enrichment](origination-date-enrichment) | Fill in missing account-open dates so age-based reporting was complete | Completed file with account-open dates filled in |
+| [Agent Training Hours](agent-training-hours) | There was no visibility into training hours; leaders needed a way to stay on top of training | Automated recurring Excel report for senior managers (COVID period) |
+| [Complaints Analytics](complaints-analytics) | Surface complaint themes and merchants with high complaint rates | Table ingested to back a complaints dashboard |
+| [Call Volume Forecasting](call-volume-forecasting) | Forecast call volume to support staffing plans | Forecast table and charts |
 
 ## Repository structure
 

@@ -18,7 +18,7 @@ Measure inbound SMS volume, response rate, and average response time so operatio
 
 ## Dashboard / reporting supported
 
-[TBD: confirm — did this feed a customer-service or QA dashboard, or go to stakeholders as a recurring workbook?]
+The script exports a three-tab Excel workbook covering month-to-date volume, hourly trends, and message-level detail.
 
 ## Tools Used
 
@@ -26,11 +26,11 @@ R (`dplyr`, `lubridate`, `openxlsx`; requires dplyr ≥ 1.1), SQL, Excel
 
 ## Key Insights
 
-[TBD: qualitative findings only, e.g. peak hours or response gaps.]
+Original findings are not published here. The sample output in this repository is synthetic and is included only to demonstrate the workflow.
 
 ## Business Impact
 
-[TBD: what changed for the customer-service team.]
+The script produces an Excel workbook of inbound volume, response rates, and response times by day and by hour.
 
 ## Skills Demonstrated
 

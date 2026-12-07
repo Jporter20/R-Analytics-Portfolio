@@ -32,11 +32,11 @@ R (`dplyr`, `tidyr`, `openxlsx`), SQL, Excel
 
 ## Key Insights
 
-[TBD: any pattern you can share qualitatively, e.g. which bucket drew the most attention. No figures unless you want them published.]
+Original findings are not published here. The sample output in this repository is synthetic and is included only to demonstrate the workflow.
 
 ## Business Impact
 
-[TBD: how the collections dashboard was used, e.g. targeting promotions or recovery assignment. Add only impact you can stand behind.]
+These metrics fed a collections dashboard, giving leadership a consistent daily and month-to-date view of delinquency-bucket mix and charge-off assignment.
 
 ## Skills Demonstrated
 

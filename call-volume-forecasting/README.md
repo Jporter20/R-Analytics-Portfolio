@@ -25,7 +25,7 @@ Each day's value is divided by the total for the same week key, so the daily sha
 
 ## Dashboard / reporting supported
 
-[TBD: confirm — staffing plan, call-center dashboard, or other?]
+The script produces a 12-month forecast table and charts comparing seasonal-naive, ETS, and ARIMA models.
 
 ## Tools Used
 
@@ -33,11 +33,11 @@ R (`forecast`, `ggplot2`), Excel
 
 ## Key Insights
 
-[TBD: which model you relied on and what the seasonal pattern meant for staffing. The sample series is synthetic.]
+Original findings are not published here. The sample series in this repository is synthetic and is included only to demonstrate the workflow.
 
 ## Business Impact
 
-[TBD]
+The script produces forecast plots and a forecast table for call volume.
 
 ## Skills Demonstrated
 

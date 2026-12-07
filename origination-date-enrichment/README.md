@@ -16,7 +16,7 @@ Fill the missing open date in a working file by matching loan numbers to origina
 
 ## Dashboard / reporting supported
 
-[TBD: which report or dashboard needed the open dates?]
+The script exports a completed file with account-open dates filled in from origination records.
 
 ## Tools Used
 
@@ -24,7 +24,7 @@ R (`dplyr`, `openxlsx`), SQL
 
 ## Business Impact
 
-[TBD]
+The script produces a completed file in which missing account-open dates have been filled from origination funded dates.
 
 ## Skills Demonstrated
 

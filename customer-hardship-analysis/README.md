@@ -2,13 +2,11 @@
 
 ## Business Problem
 
-Leadership wanted to know how much of charge-off volume was associated with customers who had lost a job. There was no field for hardship reason, so the signal had to come from free-text account notes.
+During COVID, leadership wanted to anticipate whether customers who reported losing their jobs would fail to repay their loans. There was no field for hardship reason, so the signal had to come from free-text account notes. This analysis quantified how much of charge-off volume was associated with notes mentioning job loss or unemployment.
 
 ## Objective
 
-Estimate the share of charged-off accounts, and of charge-off balance, that had a recent note mentioning job loss or unemployment, to inform collections and hardship strategy.
-
-[TBD: your existing SQL portfolio README frames this around COVID. Confirm whether to keep that context.]
+Estimate the share of charged-off accounts, and of charge-off balance, that had a recent note mentioning job loss or unemployment, to help assess repayment risk among customers who reported job loss during COVID.
 
 ## Approach
 
@@ -19,7 +17,7 @@ Estimate the share of charged-off accounts, and of charge-off balance, that had 
 
 ## Dashboard / reporting supported
 
-[TBD: confirm — one-time leadership analysis or part of a recurring report?]
+This was a COVID-period analysis. The script produces a summary of charge-off counts and balances associated with job-loss or unemployment notes.
 
 ## Tools Used
 
@@ -27,11 +25,11 @@ R (`dplyr`, `lubridate`), SQL
 
 ## Key Insights
 
-[TBD: any result you can share, qualitatively or as a rounded figure you're comfortable publishing. The sample output is synthetic and not a real result.]
+Original findings are not published here. The sample output in this repository is synthetic and is included only to demonstrate the workflow.
 
 ## Business Impact
 
-[TBD: how collections or risk used the finding.]
+This COVID-period analysis was done so leadership could better anticipate whether customers who said they had lost their jobs would not pay. The script produces a summary of the share of charge-off accounts and balances associated with those notes.
 
 ## Skills Demonstrated
 

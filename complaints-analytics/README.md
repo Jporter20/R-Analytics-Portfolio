@@ -8,6 +8,7 @@ Compliance and leadership needed to understand what customers were complaining a
 
 - Mine complaint descriptions for the most frequent terms in credit-reporting categories.
 - Build a merchant scorecard: complaints, open accounts, complaints as a percent of open accounts, percent closed, and average days to resolve.
+- Build and load a clean table of this data in R so it could be ingested to back a complaints dashboard.
 
 ## Approach
 
@@ -23,9 +24,13 @@ Compliance and leadership needed to understand what customers were complaining a
 - Aggregate by merchant: complaint count, closed count, percent closed, average days to resolve for closed complaints.
 - Join prior-month-end open accounts and express complaints as a percent of open accounts.
 
+**Dashboard table**
+
+R was used to clean and structure the complaint data and load a table that was ingested to back the complaints dashboard.
+
 ## Dashboard / reporting supported
 
-[TBD: confirm — did these feed a complaints or QA dashboard? Related work loaded multi-tab QA workbooks and the complaints report into warehouse tables for dashboards; say whether you want that pipeline described here.]
+A complaints dashboard, backed by a clean table built and loaded in R.
 
 ## Tools Used
 
@@ -33,15 +38,15 @@ R (`tm`, `SnowballC`, `wordcloud`, `RColorBrewer`, `dplyr`)
 
 ## Key Insights
 
-[TBD: themes you saw or how scorecard results were used. The sample output is synthetic.]
+Original findings are not published here. The sample output in this repository is synthetic and is included only to demonstrate the workflow.
 
 ## Business Impact
 
-[TBD: e.g. training or merchant outreach this supported.]
+The R work built and loaded a clean table that was ingested to back a complaints dashboard.
 
 ## Skills Demonstrated
 
-Text mining, complaint analytics, operational scorecards, R, data visualization
+Text mining, complaint analytics, operational scorecards, data engineering in R, data visualization
 
 ## Data
 
